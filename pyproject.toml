@@ -1,0 +1,39 @@
+[tool.poetry]
+name = "sdxl-local"
+version = "0.1.0"
+description = "Local inference for Stable Diffusion XL"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.12"
+
+# Kluczowe biblioteki SDXL – wersje kompatybilne
+diffusers = "0.27.2"
+transformers = "4.37.2"
+tokenizers = "0.15.2"
+huggingface-hub = "0.20.3"
+safetensors = "0.4.2"
+accelerate = "0.26.1"
+sentencepiece = "0.1.99"
+
+# PyTorch z CUDA (pasuje do VRAM 6 GB)
+torch = "*"
+torchvision = "*"
+
+# Podstawowe zależności
+numpy = "1.26.4"
+Pillow = "10.2.0"
+protobuf = "4.25.3"
+langchain = "^1.2.8"
+langchain-openai = "^1.1.7"
+faiss-cpu = "^1.13.2"
+python-dotenv = "^1.2.1"
+
+[[tool.poetry.source]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu121"
+priority = "explicit"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

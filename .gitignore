@@ -1,0 +1,6 @@
+data/
+image_gen_results/
+results/
+coding_agent/repo/
+__pycache__/
+.env
