@@ -6,7 +6,7 @@ def main():
     question = input("Co zmienić w repo? > ")
 
     result = chain.invoke({
-        "question": question
+        "input": question
     })
 
     print(result["answer"])

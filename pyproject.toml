@@ -1,20 +1,20 @@
 [tool.poetry]
-name = "sdxl-local"
+name = "coding_agent"
 version = "0.1.0"
-description = "Local inference for Stable Diffusion XL"
-authors = ["Your Name <you@example.com>"]
+description = "Local inference for coding agent"
+authors = ["Mateusz Pieszczek <pieszczekmateusz@gmail.com>"]
 
 [tool.poetry.dependencies]
 python = ">=3.10,<3.12"
 
 # Kluczowe biblioteki SDXL – wersje kompatybilne
-diffusers = "0.27.2"
-transformers = "4.37.2"
-tokenizers = "0.15.2"
-huggingface-hub = "0.20.3"
-safetensors = "0.4.2"
-accelerate = "0.26.1"
-sentencepiece = "0.1.99"
+# diffusers = "0.27.2"
+# transformers = "4.37.2"
+# tokenizers = "0.15.2"
+# huggingface-hub = "0.20.3"
+# safetensors = "0.4.2"
+# accelerate = "0.26.1"
+# sentencepiece = "0.1.99"
 
 # PyTorch z CUDA (pasuje do VRAM 6 GB)
 torch = "*"
@@ -28,6 +28,10 @@ langchain = "^1.2.8"
 langchain-openai = "^1.1.7"
 faiss-cpu = "^1.13.2"
 python-dotenv = "^1.2.1"
+langchain-core = "^1.2.9"
+langchain-community = "^0.4.1"
+langchain-text-splitters = "^1.1.0"
+sentence-transformers = "^5.2.2"
 
 [[tool.poetry.source]]
 name = "pytorch"

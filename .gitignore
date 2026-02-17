@@ -2,5 +2,7 @@ data/
 image_gen_results/
 results/
 coding_agent/repo/
+coding_agent/vectorstore/
 __pycache__/
 .env
+.venv
